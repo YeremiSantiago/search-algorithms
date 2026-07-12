@@ -1,0 +1,32 @@
+# Build
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+
+# Rider (JetBrains)
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Capturas y PDFs del informe (opcional, si no los quieres en el repo)
+*.pdf
+capturas/
