@@ -27,6 +27,6 @@ project.lock.json
 .DS_Store
 Thumbs.db
 
-# Capturas y PDFs del informe (opcional, si no los quieres en el repo)
+
 *.pdf
 capturas/
